@@ -6,7 +6,7 @@ from datetime import datetime
 
 # --- CONFIG ---
 # Replace the string below with your actual API Key
-API_KEY = "94e26a1f8cfc71115ec1d8bea3ec4fcb" 
+API_KEY = st.secrets["OPENWEATHER_API_KEY"] 
 
 st.set_page_config(page_title="Pressure Pal", page_icon="🌤️", layout="wide")
 
